@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <title>Stickman Fighter</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      background: #111;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      overflow: hidden;
+    }
+    canvas { display: block; }
+  </style>
+</head>
+<body>
+  <script src="https://cdn.jsdelivr.net/npm/phaser@3.60.0/dist/phaser.min.js"></script>
+  <script src="src/config/gameConfig.js?v=9"></script>
+  <script src="src/config/characters.js?v=9"></script>
+  <script src="src/systems/InputHandler.js?v=9"></script>
+  <script src="src/entities/Fighter.js?v=9"></script>
+  <script src="src/systems/CombatSystem.js?v=9"></script>
+  <script src="src/scenes/BootScene.js?v=9"></script>
+  <script src="src/scenes/MenuScene.js?v=9"></script>
+  <script src="src/scenes/CharSelectScene.js?v=9"></script>
+  <script src="src/scenes/GameScene.js?v=9"></script>
+  <script src="src/scenes/ResultScene.js?v=9"></script>
+  <script src="src/main.js?v=9"></script>
+</body>
+</html>
